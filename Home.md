@@ -1,1 +1,1 @@
-Eating is my hobby and my reliever.
+Eating is my hobby and my stress reliever.
